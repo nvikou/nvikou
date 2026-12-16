@@ -21,7 +21,7 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 ### My focus
 
 - Backend architecture & AI security (guardrails)
-- Full-stack applications & Generative UI
+- Full-stack applications
 - AI agents and conversational systems
 - AI infrastructure, LLMOps & observability
 - LLM, fine-tuning & advanced RAG pipelines
