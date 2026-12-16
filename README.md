@@ -20,11 +20,11 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 
 ### My focus
 
-- LLM & RAG systems
-- AI agents and conversational systems
 - Backend architecture
 - Full-stack applications
+- AI agents and conversational systems
 - AI infrastructure & deployment
+- LLM & RAG systems
 
 ---
 
