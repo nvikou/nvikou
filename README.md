@@ -52,7 +52,6 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 
 <br>
 
-| | |
 |:--|:--|
 | **AI** | Python · OpenAI · LangChain · LiteLLM · RAG |
 | **Backend** | FastAPI · PostgreSQL · Redis |
@@ -133,10 +132,8 @@ Production-oriented conversational assistant with memory, safety controls and pe
 
 PhD in Statistics & Econometrics. I bring statistical rigor to AI engineering.
 
-| | |
-|:--|:--|
-| 🔬 **[sigeval](https://github.com/nvikou/sigeval)** | Significance testing for LLM evaluations: paired bootstrap, permutation tests, Holm correction |
-| 📐 **[Tobit Regression](https://github.com/nvikou/Econometric-Tobit-Regression-Model)** | Maximum-likelihood Tobit estimator for censored outcomes: analytical gradient, Fisher-information inference, validated against R `censReg` |
+- 🔬 **[sigeval](https://github.com/nvikou/sigeval)**: significance testing for LLM evaluations (paired bootstrap, permutation tests, Holm correction, power analysis)
+- 📐 **[Tobit Regression](https://github.com/nvikou/Econometric-Tobit-Regression-Model)**: maximum-likelihood estimator for censored outcomes, with analytical gradient and Fisher-information inference, validated against R `censReg`
 
 ---
 
