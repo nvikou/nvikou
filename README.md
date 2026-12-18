@@ -60,6 +60,15 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 | **Infrastructure** | Docker · Linux · GitHub Actions |
 
 ---
+## Open source contributions
+
+| | |
+|:--|:--|
+| 🛡️ **[aiogram](https://github.com/aiogram/aiogram/pull/1904)** | Security fix in Telegram WebApp signature validation: forged non-ASCII hashes raised an unhandled error on an auth path instead of being rejected; now compared as bytes, constant-time, with tests |
+
+---
+
+
 
 ## Featured projects
 
