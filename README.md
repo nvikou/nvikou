@@ -65,7 +65,17 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+### 🔬 sigeval
+
+Statistically rigorous evaluation and CI regression gating for LLM & RAG systems: paired bootstrap, permutation tests, Holm correction, power analysis. Published on PyPI and as a GitHub Action.
+
+[![Repo](https://img.shields.io/badge/→_GitHub-1a1a2e?style=flat-square&logo=github)](https://github.com/nvikou/sigeval)
+[![PyPI](https://img.shields.io/pypi/v/sigeval?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/sigeval/)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🚀 VateCon
 
@@ -74,7 +84,9 @@ AI customer-support platform with RAG, citations, confidence scoring and human e
 [![Repo](https://img.shields.io/badge/→_GitHub-1a1a2e?style=flat-square&logo=github)](https://github.com/nvikou/Ai-support-chat-react-fastapi)
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🏗️ AetherGate
 
@@ -83,9 +95,9 @@ Self-hosted LLM infrastructure with LiteLLM, Open WebUI, SSO and PostgreSQL.
 [![Repo](https://img.shields.io/badge/→_GitHub-1a1a2e?style=flat-square&logo=github)](https://github.com/nvikou/open-webui-litellm-stack)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🤖 AI Emotional Support Assistant
+### 🫂 AI Emotional Support Assistant
 
 Production-oriented conversational assistant with memory, safety controls and persistent storage.
 
@@ -94,6 +106,7 @@ Production-oriented conversational assistant with memory, safety controls and pe
 </td>
 </tr>
 </table>
+
 
 ---
 
