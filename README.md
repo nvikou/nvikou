@@ -60,11 +60,13 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 | **Infrastructure** | Docker · Linux · GitHub Actions |
 
 ---
-## Open source contributions
 
-| | |
-|:--|:--|
-| 🛡️ **[aiogram](https://github.com/aiogram/aiogram/pull/1904)** | Security fix in Telegram WebApp signature validation: forged non-ASCII hashes raised an unhandled error on an auth path instead of being rejected; now compared as bytes, constant-time, with tests |
+## Open source
+
+**[aiogram](https://github.com/aiogram/aiogram)** · Telegram Bot framework for Python &nbsp;
+[![PR #1904](https://img.shields.io/badge/PR_%231904-merged-8957e5?style=flat-square&logo=github)](https://github.com/aiogram/aiogram/pull/1904)
+
+Fixed an authentication-path bug in WebApp signature validation: forged non-ASCII hashes raised an unhandled `TypeError` instead of being rejected. Replaced it with a constant-time byte comparison, covered by regression tests.
 
 ---
 
