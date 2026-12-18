@@ -52,8 +52,8 @@ I build production-oriented AI systems, LLM applications and full-stack platform
 
 <br>
 
+| **AI** | Python · OpenAI · PyTorch · PEFT (LoRA / QLoRA) · LangChain · LangGraph · LiteLLM · RAG |
 |:--|:--|
-| **AI** | Python · OpenAI · LangChain · LiteLLM · RAG |
 | **Backend** | FastAPI · PostgreSQL · Redis |
 | **Frontend** | React · TypeScript · Vite |
 | **Infrastructure** | Docker · Linux · GitHub Actions |
