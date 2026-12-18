@@ -122,7 +122,12 @@ Production-oriented conversational assistant with memory, safety controls and pe
 
 ## Research
 
-PhD in Statistics & Econometrics. Interested in statistical learning, ML, LLMs and applied AI.
+PhD in Statistics & Econometrics. I bring statistical rigor to AI engineering.
+
+| | |
+|:--|:--|
+| 🔬 **[sigeval](https://github.com/nvikou/sigeval)** | Significance testing for LLM evaluations: paired bootstrap, permutation tests, Holm correction |
+| 📐 **[Tobit Regression](https://github.com/nvikou/Econometric-Tobit-Regression-Model)** | Maximum-likelihood Tobit estimator for censored outcomes: analytical gradient, Fisher-information inference, validated against R `censReg` |
 
 ---
 
