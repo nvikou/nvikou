@@ -70,8 +70,6 @@ Fixed an authentication-path bug in WebApp signature validation: forged non-ASCI
 
 ---
 
-
-
 ## Featured projects
 
 <table>
